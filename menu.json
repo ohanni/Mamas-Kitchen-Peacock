@@ -1,0 +1,248 @@
+{
+  "brand": "Mama's Kitchen",
+  "tagline": "Fresh Juice Bar • Salads • Sandwiches",
+  "currency": "ETB",
+  "footer": "100% Fresh & Natural | Thank You for Visiting!",
+  "categories": [
+    {
+      "name": "Fruit Juices",
+      "items": [
+        {
+          "name": "Papaya Juice",
+          "price": 450,
+          "available": true
+        },
+        {
+          "name": "Pineapple Juice",
+          "price": 500,
+          "available": true
+        },
+        {
+          "name": "Watermelon Juice",
+          "price": 450,
+          "available": true
+        },
+        {
+          "name": "Orange Juice",
+          "price": 600,
+          "available": true
+        },
+        {
+          "name": "Apple Juice",
+          "price": 800,
+          "available": true
+        },
+        {
+          "name": "Avocado Juice",
+          "price": 450,
+          "available": true
+        },
+        {
+          "name": "Mixed Juice",
+          "price": 600,
+          "available": true
+        },
+        {
+          "name": "Strawberry Juice",
+          "price": 600,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Veggie & Healthy Juices",
+      "items": [
+        {
+          "name": "Carrot Juice",
+          "price": 500,
+          "available": true
+        },
+        {
+          "name": "Beetroot Juice",
+          "price": 500,
+          "available": true
+        },
+        {
+          "name": "Cucumber Juice",
+          "price": 500,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Special Juices & Bowls",
+      "items": [
+        {
+          "name": "Royal Arese",
+          "price": 700,
+          "available": true
+        },
+        {
+          "name": "Special G",
+          "price": 700,
+          "available": true
+        },
+        {
+          "name": "Safani",
+          "price": 700,
+          "available": true
+        },
+        {
+          "name": "Avocado Special",
+          "price": 700,
+          "available": true
+        },
+        {
+          "name": "Mango Special",
+          "price": 600,
+          "available": true
+        },
+        {
+          "name": "Fruit Punch",
+          "price": 600,
+          "available": true
+        },
+        {
+          "name": "Mixed Fruit",
+          "price": 750,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Smoothies",
+      "items": [
+        {
+          "name": "Mango Smoothie",
+          "price": 650,
+          "available": true
+        },
+        {
+          "name": "Strawberry Smoothie",
+          "price": 650,
+          "available": true
+        },
+        {
+          "name": "Apple Smoothie",
+          "price": 750,
+          "available": true
+        },
+        {
+          "name": "Pineapple Smoothie",
+          "price": 650,
+          "available": true
+        },
+        {
+          "name": "Papaya Smoothie",
+          "price": 650,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Milkshakes & Diet Shake",
+      "items": [
+        {
+          "name": "Strawberry Milkshake",
+          "price": 680,
+          "available": true
+        },
+        {
+          "name": "Mango Milkshake",
+          "price": 680,
+          "available": true
+        },
+        {
+          "name": "Banana Milkshake",
+          "price": 680,
+          "available": true
+        },
+        {
+          "name": "Chocolate Milkshake",
+          "price": 680,
+          "available": true
+        },
+        {
+          "name": "Avocado Milkshake",
+          "price": 680,
+          "available": true
+        },
+        {
+          "name": "Diet Shake",
+          "price": 600,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Fresh Salads",
+      "items": [
+        {
+          "name": "Creamy Corn Coleslaw Salad",
+          "price": 900,
+          "available": true
+        },
+        {
+          "name": "Mediterranean Cucumber Tomato Salad",
+          "price": 800,
+          "available": true
+        },
+        {
+          "name": "Creamy Chicken & Avocado Salad",
+          "price": 1000,
+          "available": true
+        },
+        {
+          "name": "Classic Garden Salad",
+          "price": 750,
+          "available": true
+        },
+        {
+          "name": "Tuna Cucumber Salad",
+          "price": 850,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Cold Sandwiches",
+      "items": [
+        {
+          "name": "Chicken Mayonnaise Sandwich",
+          "price": 900,
+          "available": true
+        },
+        {
+          "name": "Tuna Sandwich",
+          "price": 850,
+          "available": true
+        },
+        {
+          "name": "Cucumber Sandwich",
+          "price": 800,
+          "available": true
+        },
+        {
+          "name": "Cheese Sandwich",
+          "price": 900,
+          "available": true
+        },
+        {
+          "name": "Chicken Avocado Sandwich",
+          "price": 900,
+          "available": true
+        },
+        {
+          "name": "Egg Sandwich",
+          "price": 500,
+          "available": true
+        },
+        {
+          "name": "Vegetable Sandwich",
+          "price": 600,
+          "available": true
+        }
+      ]
+    }
+  ]
+}
